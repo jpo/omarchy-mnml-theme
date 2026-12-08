@@ -1,5 +1,7 @@
 # MNML for Omarchy
 
+![MNML preview](preview.png)
+
 MNML (minimal) is a quiet, dark charcoal-and-fog theme for Omarchy. Neutral matte charcoal surfaces keep chrome out of the way, soft fog-bone text stays crisp, and a muted silver accent marks focus without competing with the wallpaper. Natural mineral tones—moss green, alpenglow rust, dusk ochre, and slate blue—carry gently through the terminal colors.
 
 Includes five high-resolution WebP minimalist wallpapers in `backgrounds/`. Cycle through them anytime with `Super + Ctrl + Space` (or `omarchy theme bg next`).
@@ -48,6 +50,7 @@ omarchy theme set mnml
 │   └── 5-dusk-range.webp        # 3840×2560 Mountain range at sunset with trees
 ├── colors.toml                  # Omarchy 4 semantic palette + legacy ANSI keys
 ├── LICENSE
+├── preview.png                  # 1920×1080 (16:9) desktop preview
 └── README.md
 ```
 
